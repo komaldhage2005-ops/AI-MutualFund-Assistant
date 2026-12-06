@@ -1,37 +1,16 @@
+# React + Vite
 
-# AI Mutual Fund Assistant
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Project Overview
-AI Mutual Fund Assistant is an intelligent financial recommendation system that helps users understand mutual fund investment options based on their financial profile, investment goals and risk tolerance.
+Currently, two official plugins are available:
 
-## Technologies Used
-- Frontend: React.js, HTML, CSS, JavaScript
-- Backend: Python, FastAPI
-- Database: MongoDB
-- API Testing: Postman
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Main Features
-- User Registration and Login
-- Financial Profile Management
-- Risk Level Assessment
-- AI-Based Mutual Fund Recommendations
-- SIP Calculator
-- Portfolio Management
-- Dashboard and Reports
+## React Compiler
 
-## Project Workflow
-1. User Registration and Login
-2. Financial Profile Input
-3. Risk Assessment
-4. Mutual Fund Recommendation
-5. SIP Calculation
-6. Portfolio Management
-7. Dashboard and Reports
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Team Project
-Academic Project – AI Mutual Fund Assistant
+## Expanding the Oxlint configuration
 
-## Future Scope
-- Integration with live mutual fund data
-- Advanced recommendation algorithms
-- Improved portfolio analysis
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
